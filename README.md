@@ -1,4 +1,4 @@
-# Agentic Financial Research Assistant
+# AI Financial Research Agent
 
 An autonomous stock research agent built with **LangGraph**, **LangChain**, and the **ReAct** pattern. It researches any ticker — fundamentals, news sentiment, technical indicators, and analyst consensus — then produces a structured buy/sell investment brief.
 

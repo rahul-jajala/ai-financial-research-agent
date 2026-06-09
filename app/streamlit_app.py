@@ -103,10 +103,9 @@ def main():
         if ticker_input:
             st.info(f"Normalized: **{normalize_ticker(ticker_input)}**")
 
-    api_ok = bool(st.secrets.get("OPENAI_API_KEY") if hasattr(st, "secrets") else None)
     import os
-    if not api_ok:
-        api_ok = bool(os.getenv("OPENAI_API_KEY"))
+
+    api_ok = bool(os.getenv("OPENAI_API_KEY"))
     if not api_ok:
         st.warning("Set OPENAI_API_KEY in `.env` to run research.")
     if not os.getenv("TAVILY_API_KEY"):

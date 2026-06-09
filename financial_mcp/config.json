@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "financial-research-agent": {
+      "command": "python",
+      "args": ["-m", "financial_mcp.server"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    }
+  }
+}
